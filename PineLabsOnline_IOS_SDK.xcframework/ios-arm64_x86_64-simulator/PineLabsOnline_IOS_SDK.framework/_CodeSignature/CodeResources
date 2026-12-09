@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		VX/HUrdS7/3cgoPVIGpBkmrCXk8=
+		/lQssyNM51WK/CGTC3H9/C/mjwM=
 		</data>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Base.lproj/Main.storyboardc/8rd-fB-Z5f-view-gWH-4G-n32.nib</key>
 		<data>
-		p9dJvJxBC/kkbFjKlEh0uQHkq9g=
+		bbtne7bNcCrLLfm00G1L+6ITo5w=
 		</data>
 		<key>Base.lproj/Main.storyboardc/9Vs-5o-E9c-view-3yc-qv-xkW.nib</key>
 		<data>
@@ -210,7 +210,7 @@
 		</data>
 		<key>Base.lproj/Main.storyboardc/axW-UA-H7t-view-00R-Lo-ERw.nib</key>
 		<data>
-		IR1E59NhaMcZkWZUa1np+gXxe50=
+		mlBuqCtJZA5yS8qWBKrTGSRqWK0=
 		</data>
 		<key>Base.lproj/Main.storyboardc/bAP-G5-hXd-view-00f-9I-fao.nib</key>
 		<data>
@@ -298,7 +298,7 @@
 		</data>
 		<key>Base.lproj/Main.storyboardc/landing_page.nib</key>
 		<data>
-		FGwxhY7suAH/Fh+i4uiKGtKxlGY=
+		ihSGT/Y3keqqRC1RbCZ2XoxGYA8=
 		</data>
 		<key>Base.lproj/Main.storyboardc/lap-VJ-Ks9-view-AkP-oO-y3D.nib</key>
 		<data>
@@ -454,7 +454,7 @@
 		</data>
 		<key>HeaderView.nib</key>
 		<data>
-		41BvgIpdgQ2QeXE7ebMfh+tu5Yc=
+		O7cndKlVP6jgzgoWJjef/PQivL0=
 		</data>
 		<key>Headers/IOS_SDK_V2.h</key>
 		<data>
@@ -470,11 +470,11 @@
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		IhK2EBxo8rCoTT22V/JpB/seF3Y=
+		ofYrNZcudL4CjQaqeEZSMCvB4LM=
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ERJ7Rp/4JZGrbv/P+n+j83i4nWg=
+		q3MEEQfg5lWjzUeIrkcLZ9D8ZZ0=
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -482,19 +482,19 @@
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ERJ7Rp/4JZGrbv/P+n+j83i4nWg=
+		q3MEEQfg5lWjzUeIrkcLZ9D8ZZ0=
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		cs/PRNgCCHK4ytU8paO9ep7RZXg=
+		70eAsncJdPM9i90EtPpQ69lTEwM=
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		IhK2EBxo8rCoTT22V/JpB/seF3Y=
+		ofYrNZcudL4CjQaqeEZSMCvB4LM=
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		JkOZJ7+BpQIi6/lWo5fJ4C0koNY=
+		qap1op9deJ8U511pe/57iGGdraQ=
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -502,11 +502,11 @@
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		JkOZJ7+BpQIi6/lWo5fJ4C0koNY=
+		qap1op9deJ8U511pe/57iGGdraQ=
 		</data>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		9Fsxv1cs6yfJtBvETY0nx+I2fWc=
+		a0VIBWTMJIGe7N+abBG6vDpzTKw=
 		</data>
 		<key>OrderSummaryMainView.nib</key>
 		<data>
@@ -535,7 +535,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/lRoudKGDSQnU/hCRkzoKC2WDJ8y2cyZGJYW+2SPjlg=
+			fjwrGXT3EsIit5IAzSpKyJaniVFQT7RQtuiBfdfCfi0=
 			</data>
 		</dict>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
@@ -591,7 +591,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2aGExUMxrGHvdMlhv9753+2h036wh6k47PLoiHQsJwA=
+			GBjLKloQAmqQmSZAkax1lXIRO6nWgtfryG77AD6gTgU=
 			</data>
 		</dict>
 		<key>Base.lproj/Main.storyboardc/9Vs-5o-E9c-view-3yc-qv-xkW.nib</key>
@@ -892,7 +892,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7aW4v/JmdVzBo6UoR3yX263DFTudV5cFkq/Ybtoj49U=
+			8RklqSvRnUdaIEOnu+bxnWcFzW7m4X+xU2QTr5rp+rw=
 			</data>
 		</dict>
 		<key>Base.lproj/Main.storyboardc/bAP-G5-hXd-view-00f-9I-fao.nib</key>
@@ -1046,7 +1046,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cB1QU/8YHQW/UUlDc19ryBw+PHnUCVeeFNKUaXmjfcc=
+			FFKByByK4flLx0qPWX/xmXLcJqpBSNeOI5vnx9aHTQg=
 			</data>
 		</dict>
 		<key>Base.lproj/Main.storyboardc/lap-VJ-Ks9-view-AkP-oO-y3D.nib</key>
@@ -1319,7 +1319,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+ATYES50R5rBenPr+ptGXbI5V3O6yse7RKTp7dFeXHs=
+			JUF58cAsFbgfTxBjR0bMMZBPz+jjk1R1hVRTE4B+pJY=
 			</data>
 		</dict>
 		<key>Headers/IOS_SDK_V2.h</key>
@@ -1340,14 +1340,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BxyYea8reNJ/x8TrRKxNxZC5rlaZt2UlqjV7MIlpzDc=
+			Pv+p+FAV/bzV57TDpWeYzjl5m+o1oSRtiAlvzcVU430=
 			</data>
 		</dict>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KvQY24YsAfwWP4Q9LrWXIeQHjHu9Gh/pYkC42fjeYdk=
+			8S53IMfNjskC3vX51G4EQRQUukhN2RYmLr0/DtFhOkM=
 			</data>
 		</dict>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -1361,28 +1361,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KvQY24YsAfwWP4Q9LrWXIeQHjHu9Gh/pYkC42fjeYdk=
+			8S53IMfNjskC3vX51G4EQRQUukhN2RYmLr0/DtFhOkM=
 			</data>
 		</dict>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			alc3fQQ4JF0S3QXozUNRaX3GkxdKqRHhOtt6lpojbMc=
+			GGgyMGbBJd3XxBKNva6psP5LJ5z7gUe/KvyvW6TXbEk=
 			</data>
 		</dict>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BxyYea8reNJ/x8TrRKxNxZC5rlaZt2UlqjV7MIlpzDc=
+			Pv+p+FAV/bzV57TDpWeYzjl5m+o1oSRtiAlvzcVU430=
 			</data>
 		</dict>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1QxY28fd7XriVPG/oHO21eta77VD4naTRYcU2xJyqxQ=
+			Pns5MxnZuf+eNQuMI+VldWuAZSXS+Yd0RXkqze2MccI=
 			</data>
 		</dict>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -1396,14 +1396,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1QxY28fd7XriVPG/oHO21eta77VD4naTRYcU2xJyqxQ=
+			Pns5MxnZuf+eNQuMI+VldWuAZSXS+Yd0RXkqze2MccI=
 			</data>
 		</dict>
 		<key>Modules/PineLabsOnline_IOS_SDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cUpdrv05eKHPFXWvIqoowwkABs+KooWCgFvHUKzW3dw=
+			czvHUwY5xUv9ILFA+2bbmh15w/b48XUcPMVK1pHFFkE=
 			</data>
 		</dict>
 		<key>OrderSummaryMainView.nib</key>
