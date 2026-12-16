@@ -113,6 +113,11 @@ public class EdgeController {
   @objc func onCancelTxn(orderId: Swift::String, code: Swift::Int, message: Swift::String)
   @objc func onPressedBackButton(code: Swift::Int, message: Swift::String)
 }
+@objc public protocol ResponseCallbackWithSignature : PineLabsOnline_IOS_SDK::ResponseCallback {
+  @objc optional func onFailureResponse(orderID: Swift::String, status: Swift::String, code: Swift::String, message: Swift::String, signature: Swift::String?)
+  @objc optional func onSuccessResponse(orderId: Swift::String, status: Swift::String, signature: Swift::String?)
+  @objc optional func onCancelTxn(orderId: Swift::String, code: Swift::Int, message: Swift::String, signature: Swift::String?)
+}
 @objc @_inheritsConvenienceInitializers @_Concurrency::MainActor @preconcurrency public class WebViewController : UIKit::UIViewController, WebKit::WKNavigationDelegate, WebKit::WKScriptMessageHandler, WebKit::WKUIDelegate, UIKit::UINavigationControllerDelegate, SafariServices::SFSafariViewControllerDelegate {
   @_Concurrency::MainActor @preconcurrency public static let ALERT_MESSAGE: Swift::String
   @_Concurrency::MainActor @preconcurrency @objc override dynamic public func viewWillAppear(_ animated: Swift::Bool)
